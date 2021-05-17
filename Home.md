@@ -18,4 +18,6 @@ Netscaler01 = 192.168.0.11
 Netscaler02 = 192.168.0.12
 pfsense01 = 192.168.0.39
 
+https://techcampbucket1.s3-ap-southeast-2.amazonaws.com/homelab.png
+
 
